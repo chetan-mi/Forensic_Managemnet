@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry excluding="ui/" kind="src" path="desktop_app/src"/>
+	<classpathentry kind="src" path="desktop_app/src/ui"/>
+	<classpathentry excluding="src/" kind="src" path="web_app"/>
+	<classpathentry kind="src" path="web_app/src"/>
+	<classpathentry kind="lib" path="lib/mysql-connector-java-8.0.23.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

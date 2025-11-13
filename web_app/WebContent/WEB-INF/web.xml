@@ -1,0 +1,96 @@
+<!-- File path: WebContent/WEB-INF/web.xml -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://java.sun.com/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://java.sun.com/xml/ns/javaee
+             http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd"
+         version="3.0">
+
+    <display-name>Fraud Detection Web App</display-name>
+
+    <!-- Servlet Definitions -->
+    <servlet>
+        <servlet-name>AddCaseServlet</servlet-name>
+        <servlet-class>servlets.AddCaseServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddCaseServlet</servlet-name>
+        <url-pattern>/AddCaseServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddEvidenceServlet</servlet-name>
+        <servlet-class>servlets.AddEvidenceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddEvidenceServlet</servlet-name>
+        <url-pattern>/AddEvidenceServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddPersonnelServlet</servlet-name>
+        <servlet-class>servlets.AddPersonnelServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddPersonnelServlet</servlet-name>
+        <url-pattern>/AddPersonnelServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddAnalysisServlet</servlet-name>
+        <servlet-class>servlets.AddAnalysisServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddAnalysisServlet</servlet-name>
+        <url-pattern>/AddAnalysisServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ViewCasesServlet</servlet-name>
+        <servlet-class>servlets.ViewCasesServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewCasesServlet</servlet-name>
+        <url-pattern>/ViewCasesServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ViewEvidenceServlet</servlet-name>
+        <servlet-class>servlets.ViewEvidenceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewEvidenceServlet</servlet-name>
+        <url-pattern>/ViewEvidenceServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ViewPersonnelServlet</servlet-name>
+        <servlet-class>servlets.ViewPersonnelServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewPersonnelServlet</servlet-name>
+        <url-pattern>/ViewPersonnelServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ViewAnalysisServlet</servlet-name>
+        <servlet-class>servlets.ViewAnalysisServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewAnalysisServlet</servlet-name>
+        <url-pattern>/ViewAnalysisServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Welcome File Configuration -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- Error Page Configuration -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/error.jsp</location>
+    </error-page>
+
+</web-app>
